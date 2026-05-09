@@ -1,0 +1,228 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+   background: linear-gradient(to right, rgb(133, 133, 161), rgb(199, 187, 187), rgb(176, 176, 189));
+   font-family: Georgia, 'Times New Roman', Times, serif;
+  flex-wrap: wrap;
+
+}
+
+nav{
+    
+    height: 10%;
+    
+    position: relative;
+}
+
+.logo{
+    position: absolute;
+    top: 25%;
+    left: 10%;
+    font-size: 45px;
+}
+
+.links{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+     top: 37%;
+    
+    font-size: 25px;
+}
+
+.icons{
+    position: absolute;
+    right: 2%;
+     top: 37%;
+    
+    font-size: 25px;
+
+    
+}
+
+.links a{
+    margin-right: 20px;
+}
+
+.icons i{
+    margin-right: 20px;
+    font-size: 25px;
+}
+
+.hero{
+    height: 90%;
+    width: 100%;
+  
+  
+}
+
+.left{
+    height: 100%;
+    width: 30%;
+   
+    position:absolute;
+    left: 10%;
+    top: 10%;
+}
+
+.left .badge{
+    font-size: 20px;
+
+}
+
+.left h1{
+    font-size: 100px;
+}
+
+.left .para{
+    font-size: 20px;
+    line-height: 25px;
+}
+
+.right{
+    position: absolute;
+    top: 10%;
+    left: 160%;
+    height: 60%;
+    width: 80%;
+
+    background-image: url(https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z2lybCUyMG1vZGVsfGVufDB8fDB8fHww);
+    border-radius: 5px;
+    
+    background-size: cover;
+  
+}
+
+.color{
+    display: flex;
+    gap: 30px;
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+.color .color1{
+    background-color: rgb(93, 95, 94);
+    border-radius: 50%;
+    color: rgb(93, 95, 94);
+    font-size: 25px;
+    width: 30px; 
+}
+
+
+.color .color2{
+    background-color: whitesmoke;
+    border-radius: 50%;
+     color: whitesmoke;
+     font-size: 25px;
+     width: 30px; 
+}
+
+.color .color3{
+    background-color:rgb(216, 112, 147);
+    border-radius: 50%;
+     color: palevioletred;
+     font-size: 25px;
+     width: 30px; 
+   
+    }
+
+    .details h2{
+        font-size: 25px;
+        padding-top: 50px;
+    }
+    
+    .details p{
+        font-size: 18px;
+        line-height: 25px;
+
+    }
+
+    .lower-icon{
+        margin-top: 50px;
+        display: flex;
+        gap: 90px;
+        font-size: 25px;
+        margin-bottom: 25px;
+        
+    }
+    .lower-icon1{
+        
+        font-size: 25px;
+        background-color: rgba(245, 245, 220, 0.598);
+        border-radius: 50%;
+        
+        
+    }
+    .lower-icon2{
+        
+        font-size: 25px;
+          background-color: rgba(245, 245, 220, 0.598);
+          border-radius: 50%;
+    }
+    .lower-icon3{
+        
+        font-size: 25px;
+          background-color: rgba(245, 245, 220, 0.598);
+          border-radius: 50%;
+          
+    }
+
+    .icontext{
+        display: flex;
+        gap: 50px;
+       
+    }
+
+    .vertical{
+        position: relative;
+        transform: rotate(-90deg);
+       
+        font-size: 35px;
+        bottom: 60%;
+       left: 100%;
+       
+    }
+
+    .bigbox{
+        font-size:50px;
+        display: flex;
+        gap: 50px;
+        position:relative; 
+        left: 170%;
+        bottom: 20%;
+       
+       
+    }
+
+    .bigbox p{ 
+        font-size: 20px; 
+
+    }
+
+    .bag{
+        position:relative;
+        bottom: 50%;  
+    left: 215%; 
+    background-color: rgb(226, 199, 199);
+    border-radius: 47%;
+    height:100px;
+width: 100px;
+border: none; }
+   
+.money{
+    position: relative;
+    bottom: 105%;
+    left: 137%;
+    font-size: 25px;
+    width: 80px;
+    height: 60px;
+    border-radius: 25%;
+    border: none;
+}
+    
